@@ -4,7 +4,7 @@
 
 **Figure View 1.0.0** · Obsidian 桌面版 1.8.7 及以上 · 插件 ID `fig-view`
 
-[下载插件 ZIP](https://github.com/ncepuee/FigureView/releases/download/v1.0.0/fig-view-1.0.0.zip) · [中文说明](https://github.com/ncepuee/FigureView/blob/main/README.md) · [English](https://github.com/ncepuee/FigureView/blob/main/README_EN.md)
+[下载插件 ZIP](https://github.com/ncepuee/FigureView/releases/download/v1.0.0/fig-view-1.0.0.zip) · [English](https://github.com/ncepuee/FigureView/blob/main/README.md) · [中文说明](https://github.com/ncepuee/FigureView/blob/main/README_CN.md)
 
 ## 第一个预览
 
